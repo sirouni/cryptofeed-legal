@@ -38,7 +38,7 @@
 
 <main class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 25 November 2026 · Product: Floating Crypto (iOS)</p>
+  <p class="date">Effective 13 December 2026 · Product: Floating Crypto (iOS)</p>
   <p>This policy describes how Floating Crypto handles information related to public market quotes, local preferences, and Picture in Picture. Using the app means you understand the practices below. If you do not, stop using the app.</p>
 <h2>What we collect</h2>
 <p>Floating Crypto <strong>does not offer accounts</strong> and <strong>does not sell personal data</strong>. Preferences stay on your device. Showing quotes makes ordinary network requests to public market-data providers.</p>
@@ -49,11 +49,13 @@
 <h3>What appears in Picture in Picture</h3>
 <p>The quotes you choose are rendered into a system Picture in Picture window. Anyone who can see that screen can see those quotes. The app does not upload them to a Floating Crypto server.</p>
 <h3>What appears on Dynamic Island, Live Activity, and widgets</h3>
-<p>Dynamic Island, Live Activity, and Home/Lock widgets render the same last quote already on the device. They do not collect extra data and are not uploaded to a Floating Crypto server.</p>
+<p>Widgets display quotes cached on the device. For background Live Activity updates, the push service stores the activity push token and selected symbols, including comparison groups, and sends quotes through Apple Push Notification service.</p>
+<h3>Cloud price alerts</h3>
+<p>If you turn on subscribed cloud alerts, our service stores your Apple subscription transaction identifier and status, the device push token and a random installation identifier, and the symbols, target prices and recent trigger times. We use these records to monitor prices from Binance, OKX and Coinbase, prevent duplicate alerts and deliver notifications through Apple. Stop cloud monitoring in the app to remove the device registration, rules and queued alerts. Inactive device registrations are removed after 30 days, and inactive subscription records without devices after 90 days.</p>
 <h3>Silent audio and the background</h3>
 <p>While Picture in Picture is open, the app starts a silent audio session so the window can keep updating in the background. Nothing audible is played, and no audio is collected. The session uses <code>UIBackgroundModes: audio</code> with a zero-volume buffer. It exists only to keep Picture in Picture alive. It is not a music player and it is not used for tracking.</p>
 <h3>Analytics and tracking</h3>
-<p>This version <strong>does not</strong> include third-party advertising or tracking SDKs, and it <strong>does not</strong> use data to track you across apps. The app sends one anonymous usage report during the first 7 days after install: a random install ID generated on the device and a single usage bucket (for example, whether Picture in Picture was used, on how many days, and whether the lifetime unlock was bought). It contains no device identifiers, account, quotes, watchlist, or entry prices. It is used only to improve the product, is not linked to your identity, and is never sold.</p>
+<p>This version <strong>does not</strong> include third-party advertising or tracking SDKs, and it <strong>does not</strong> use data to track you across apps. When usage reporting is enabled, the app attempts to send one anonymous report after seven full days from first launch: a random install ID generated on the device and a single usage bucket (for example, whether Picture in Picture was used, whether use repeated on one day or spanned several days, and whether the lifetime unlock was bought). It contains no device identifiers, account, quotes, watchlist, or entry prices. It is used only to improve the product, is not linked to your identity, and is never sold.</p>
 <h2>How we use information</h2>
 <ul><li><strong>To run the app:</strong> show quotes and cast them to Picture in Picture</li><li><strong>Not used for:</strong> ad targeting, data brokerage, selling personal data, or investment advice</li></ul>
 <h2>Retention</h2>
@@ -75,7 +77,7 @@
     <a href="support.html">Support</a>
     <a href="mailto:sirouni@gmail.com">sirouni@gmail.com</a>
   </div>
-  <nav class="langs" aria-label="Language"><a href="privacy.html" aria-current="page">English</a><a href="zh-Hans/privacy.html">简体中文</a><a href="zh-Hant/privacy.html">繁體中文</a><a href="ja/privacy.html">日本語</a><a href="ko/privacy.html">한국어</a><a href="de-DE/privacy.html">Deutsch</a><a href="fr-FR/privacy.html">Français</a><a href="ru/privacy.html">Русский</a><a href="it/privacy.html">Italiano</a><a href="ar-SA/privacy.html">العربية</a><a href="he/privacy.html">עברית</a></nav>
+  <nav class="langs" aria-label="Language"><a href="privacy.html" lang="en" aria-current="page">English</a><a href="zh-Hans/privacy.html" lang="zh-Hans">简体中文</a><a href="zh-Hant/privacy.html" lang="zh-Hant">繁體中文</a><a href="ja/privacy.html" lang="ja">日本語</a><a href="ko/privacy.html" lang="ko">한국어</a><a href="de-DE/privacy.html" lang="de-DE">Deutsch</a><a href="fr-FR/privacy.html" lang="fr-FR">Français</a><a href="ru/privacy.html" lang="ru">Русский</a><a href="it/privacy.html" lang="it">Italiano</a><a href="ar-SA/privacy.html" lang="ar-SA">العربية</a><a href="he/privacy.html" lang="he">עברית</a></nav>
   <p style="margin:18px 0 0">© 2026 Floating Crypto</p>
 </footer>
 
